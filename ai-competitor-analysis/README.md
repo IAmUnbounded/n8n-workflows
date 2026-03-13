@@ -16,7 +16,7 @@ This n8n workflow scrapes Reddit r/SaaS for real user frustrations, searches Pro
 
 ## Prerequisites
 
-- [Docker](https://docs.docker.com/get-docker/) and a lightweight runtime like [Colima](https://github.com/abetterinternet/colima) (macOS)
+- [Docker](https://docs.docker.com/get-docker/) and a lightweight runtime like [Colima](https://github.com/abiosoft/colima) (macOS)
 - A [TinyFish API key](https://agent.tinyfish.ai/signup) (free, 500 steps included)
 - A [Google Gemini API key](https://aistudio.google.com/apikey) (free tier available)
 
